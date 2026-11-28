@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nguyên lý Bơm Xe Đạp 3D",
+  "description": "Mô phỏng tương tác 3D nguyên lý hoạt động của bơm pít-tông xe đạp, van một chiều và các yếu tố làm thay đổi áp suất chất khí.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
